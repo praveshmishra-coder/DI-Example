@@ -1,0 +1,62 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio Files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+
+# Publish Output
+publish/
+TestResults/
+*.Publish.xml
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+*.psmdcp
+
+# Rider and VS Code
+.idea/
+.vscode/
+
+# OS Generated Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Build Results
+*.exe
+*.dll
+*.pdb
+*.cache
+*.dbmdl
+*.dbproj.schemaview
+
+# dotenv files (if you use them)
+.env
+.env.*
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# User-specific files
+*.rsuser
